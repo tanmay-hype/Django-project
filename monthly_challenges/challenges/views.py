@@ -1,9 +1,8 @@
 
 
-from django.http import HttpResponse , HttpResponseNotFound , HttpResponseRedirect
+from django.http import Http404 , HttpResponseNotFound , HttpResponseRedirect
 from django.shortcuts import render , redirect
 from django.urls import reverse
-
 
 monthly_challenges = {
     "january": "consume no sugar!",
@@ -59,5 +58,5 @@ def monthly_challenge(request, month):
         })
        
     except:
-           return HttpResponseNotFound("<h1>enter a valid month</h1>")
+       raise Http404()
   

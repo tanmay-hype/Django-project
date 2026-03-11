@@ -1,13 +1,25 @@
 {% extends "base.html" %}
+{% load static %}
+
+{% block css_files %}
+<link rel="stylesheet" href="{% static 'challenges/challenges.css' %}">
+{% endblock %}
 
 {% block page_title%}
 All Challenges
 {% endblock %}
 
 {% block content %}
+  {% include "C:\Users\tanuk\OneDrive\Desktop\monthly challenges\monthly_challenges\challenges\templates\includes\header.html" %}
    <ul>
     {% for month in months %}
     <li><h1><a href="{% url "month-challenge" month %}">{{ month }}</a></h1></li>
     {% endfor %}
    </ul>
 {% endblock %}
+
+
+
+
+
+

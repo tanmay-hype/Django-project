@@ -5,10 +5,13 @@
 {% endblock %}
 
 {% block content %}
-    <h1> {{month_name|title }} Challenge </h1>
-    {% if text is not none %}
-    <h2>{{ text }}</h2>
-    {% else %}
+ {% include "C:\Users\tanuk\OneDrive\Desktop\monthly challenges\monthly_challenges\challenges\templates\includes\header.html" %}
+   
+  
+   <h1> {{month_name|title }} Challenge </h1>
+   {% if text is not none %}
+   <h2>{{ text }}</h2>
+   {% else %}
        <p> There is no challenge for this month yet</p>
     {% endif %}
 {% endblock %}
